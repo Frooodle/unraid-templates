@@ -18,7 +18,7 @@ Such as adding --schedule "0 0 4 * * *"  in order to have watchtower auto update
   <Category>Other:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://containrrr.dev/watchtower/images/logo-450px.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Frooodle/unraid-templates/main/icons/watchtower-icon.png</Icon>
   <ExtraParams/>
   <PostArgs>--schedule "0 0 4 * * *" --cleanup</PostArgs>
   <CPUset/>
